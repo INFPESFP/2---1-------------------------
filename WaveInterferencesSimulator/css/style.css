@@ -1,0 +1,160 @@
+/* ===== 기본 설정 ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    padding: 30px;
+}
+
+/* ===== Home ===== */
+
+.home-container {
+    min-height: 90vh;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.home-container h1 {
+    font-size: 2.3rem;
+    margin-bottom: 20px;
+}
+
+.description {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 40px;
+}
+
+#startButton {
+    padding: 15px 40px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* ===== Simulation ===== */
+
+.simulation-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.simulation-container h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* 그래프 */
+
+.graph-section {
+    margin-bottom: 25px;
+}
+
+.graph-section h2 {
+    margin-bottom: 10px;
+}
+
+canvas {
+    width: 100%;
+    height: 250px;
+
+    border: 1px solid #ccc;
+    background: white;
+}
+
+/* 아래 패널 */
+
+.bottom-panel {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 20px;
+}
+
+.control-panel,
+.result-panel {
+
+    background: white;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    border: 1px solid #ddd;
+}
+
+/* 슬라이더 */
+
+#phaseSlider {
+
+    width: 100%;
+
+    margin: 15px 0;
+}
+
+/* 위상 버튼 */
+
+.phase-buttons {
+
+    display: grid;
+
+    grid-template-columns: repeat(4,1fr);
+
+    gap:10px;
+
+    margin-bottom:20px;
+}
+
+.phase-buttons button{
+
+    padding:10px;
+}
+
+/* 함수 생성 버튼 */
+
+#createWaveButton{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-bottom:20px;
+}
+
+/* 생성된 함수 */
+
+#waveList{
+
+    min-height:120px;
+
+    border:1px solid #ddd;
+
+    padding:10px;
+
+    border-radius:8px;
+
+    background:#fafafa;
+}
+
+/* 결과 */
+
+.result-panel p{
+
+    margin:15px 0;
+
+    font-size:17px;
+}
